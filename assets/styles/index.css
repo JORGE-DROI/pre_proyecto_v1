@@ -403,7 +403,7 @@ footer small {
 
 @media(max-width:1024px) {
     .hero {
-        min-height: 75vh;
+        min-height: 100vh;
         padding: 30px
     }
 
@@ -456,7 +456,7 @@ footer small {
 
 @media(max-width:640px) {
     .hero {
-        min-height: 82vh;
+        min-height: 100vh;
         padding: 24px 18px
     }
 
