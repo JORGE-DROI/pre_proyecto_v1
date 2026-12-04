@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/styles/index.css">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<title>Cabañas Salto del Agua Llovida</title>
+</head>
+<body>
+
+<header class="hero">
+<h1 class="title">CABAÑAS SALTO DEL AGUA LLOVIDA</h1>
+<p>Tu escapada en la sierra, entre bosque y cascada</p>
+<span>Renta de cabañas • Tirolesa • Senderismo • Acampado</span>
+<a class="btn-wa" href="https://wa.me/526181267630" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="white" style="vertical-align:-4px;margin-right:8px"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 22a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22"/></svg>WhatsApp</a>
+</header>
+
+<section data-aos="fade-up">
+<h2>Bienvenido a tu escapada en la sierra</h2>
+<p class="sub">En Cabañas Salto del Agua Llovida te desconectas del ruido y te conectas con la naturaleza: bosque de pino, aire puro, fogata y la cascada a unos pasos de tu cabaña.</p>
+<div class="cards">
+<div class="card"><h3>Descansa</h3><p>Cabañas equipadas para 2, 4 y 6 personas, cocina, asador y terraza</p></div>
+<div class="card"><h3>Aventura</h3><p>Tirolesa, senderismo y acampado para vivir la sierra con tu familia o pareja</p></div>
+<div class="card"><h3>Naturaleza</h3><p>Salto del Agua Llovida, bosque, estrellas y silencio que se siente</p></div>
+</div>
+<p class="sub">Ideal para parejas, familia y amigos que buscan descansar y vivir una aventura.</p>
+</section>
+
+<section class="verde" data-aos="fade-up">
+<h2>Lo que hacemos por ti</h2>
+<p class="sub">Experiencias destacadas en la sierra de Durango, naturaleza y aventura</p>
+<div class="features">
+<div data-aos="zoom-in"><div class="circle">✓</div><b>Atención 24/7</b><p>Soporte por WhatsApp antes, durante y después de tu estancia</p></div>
+<div data-aos="zoom-in"><div class="circle">▦</div><b>Reserva flexible</b><p>Reserva tu fecha con anticipo y cambia sin complicaciones</p></div>
+<div data-aos="zoom-in"><div class="circle">⌂</div><b>Cabañas equipadas</b><p>Cocina completa, asador, fogata, terraza e internet satelital</p></div>
+<div data-aos="zoom-in"><div class="circle">◎</div><b>Ubicaciones únicas</b><p>En la Sierra de Durango, bosque y cascada a pocos minutos</p></div>
+</div>
+</section>
+
+<section data-aos="fade-up">
+<h2 data-aos="fade-up" >Actividades y experiencias</h2>
+<p class="sub" data-aos="fade-up">Toca una actividad para ver más fotos</p>
+<div class="galeria" id="galeriaBox"></div>
+</section>
+
+<section id="cabanas">
+<h2 data-aos="fade-up" >Nuestras cabañas</h2>
+<p class="sub" data-aos="fade-up">Toca una opción y te manda directo a WhatsApp</p>
+<div class="toggle" data-aos="fade-up">
+<button id="btnPremium" onclick="cambiar('premium')">Ver PREMIUM →</button>
+<button id="btnRustica" class="active" onclick="cambiar('rustica')">Ver RÚSTICA ✓</button>
+</div>
+<div class="cabana-head" data-aos="fade-up"><h3 id="cTitulo"></h3><p id="cInfo"></p><p id="cDesc"></p></div>
+<div class="fotos" id="fotosBox"></div>
+<div class="precios"><h4>Precios por noche</h4><p id="p1"></p><p id="p2"></p><p style="font-size:15px;font-weight:normal">Reserva con anticipo</p></div>
+<div class="incluye"><h4>¿QUÉ INCLUYE?</h4><ul id="lista"></ul></div>
+<a data-aos="zoom-in" class="reserva" id="btnReserva" target="_blank">RESERVA TU FECHA AHORA<br><small>Salto Del Agua Llovida</small></a>
+</section>
+
+<footer>
+<div class="foot">
+<div><b>CABAÑAS SALTO DEL AGUA LLOVIDA</b><p>Cabañas en la Sierra de Durango para descansar y vivir la naturaleza</p></div>
+<div><b>CONTACTO</b><p>WhatsApp: 618 126 7630<br>Durango, México</p></div>
+<div><b>INFORMACIÓN</b><p>Cabañas • Tirolesa<br>Senderismo • Acampado</p></div>
+<div><b>SÍGUENOS</b><p>Instagram • Facebook<br>WhatsApp</p></div>
+</div>
+<small>© 2026 CABAÑAS SALTO DEL AGUA LLOVIDA • Todos los derechos reservados</small>
+</footer>
+
+<div id="modal" class="modal">
+<div class="modal-box">
+<span class="cerrar" onclick="cerrarModal()">✕</span>
+<h3 id="mTitulo"></h3><p id="mDesc"></p>
+<div id="mGaleria" class="m-galeria"></div>
+<a id="mBtn" class="btn-wa" target="_blank">Reservar por WhatsApp</a>
+</div>
+</div>
+
+<script src="assets/js/index.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init({duration:800,once:true,offset:80});</script>
+</body>
+</body>
+</html>
